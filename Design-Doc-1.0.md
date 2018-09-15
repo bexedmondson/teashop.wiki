@@ -1,5 +1,5 @@
 MVP BEX
-- port existing code (/)
+- port existing code DONE
 - customer and text box appears
 - four active slots at bottom of screen with ingredients already in
 - bowl
